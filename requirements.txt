@@ -9,3 +9,7 @@ pydantic~=2.13.4
 pwdlib~=0.3.0
 fastapi-mail~=1.6.5
 pytest~=9.1.1
+uvicorn
+psycopg2
+python-multipart
+pip install pwdlib[argon2]

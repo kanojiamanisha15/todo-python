@@ -5,6 +5,7 @@ from src.user.router import user_router
 from fastapi.responses import JSONResponse
 from src.utils.logger import logger
 import time
+import os
 
 from fastapi.staticfiles import StaticFiles
 
@@ -13,6 +14,8 @@ Base.metadata.create_all(engine)                #this line shall create the tabl
 #this line is usually avoided on production/when using alembic migrations because when we are testing & creating tables then it would create automatically.
 
 app = FastAPI(title="My FastAPI Todo Application")
+
+os.makedirs("uploads", exist_ok=True)
 
 app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")         #fastapi doesn't automatically expose our uploads folder over HTTP, we need to mount it as static directory.
 
