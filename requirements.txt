@@ -1,0 +1,11 @@
+sqlalchemy~=2.0.51
+pyjwt~=2.13.0
+fastapi~=0.139.0
+pydantic-settings~=2.14.2
+aiofiles~=25.1.0
+alembic~=1.18.5
+uliweb-alembic~=0.6.9
+pydantic~=2.13.4
+pwdlib~=0.3.0
+fastapi-mail~=1.6.5
+pytest~=9.1.1
