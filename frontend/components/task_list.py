@@ -2,7 +2,11 @@ import streamlit as st
 from components.todo_card import show_todo_card
 
 def show_empty_task_state(search:str, status:str):
-    st.markdown(unsafe_allow_html=True)
+    st.markdown("""
+        <div style="text-align: center; padding: 30px;">
+            <h3>📋 No tasks found</h3>
+        </div>
+        """,unsafe_allow_html=True)
 
     if search:
         st.info(f"No task found for {search}")
