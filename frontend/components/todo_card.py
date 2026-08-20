@@ -19,7 +19,7 @@ def toggle_task_status(task:dict|None=None)->None:            #toggle the comple
 
     try:
         with st.spinner("Updating task status..."):
-            update_task(task_id=task_id, token=token, title=title, description=description, is_completed=new_status)
+            update_task(task_id, token=token, title=title, description=description, is_completed=new_status)
         clear_task_stats_cache()
         st.rerun()
     except AuthenticationError as e:
@@ -51,7 +51,7 @@ def show_attachment(file:dict|None)->None:
                 return
             try:
                 with st.spinner("Downloading..."):
-                    response = get_task_file(file_id, token)
+                    response = get_task_file(token, file_id)
 
                 st.download_button(label="💾 Save File", data=response.content, file_name=file_name, mime=file_type, key=f"save_file_{file_id}", use_container_width=True,)
             except AuthenticationError:
@@ -110,9 +110,11 @@ def show_todo_card(task: dict) -> None:
             if st.button("✏️ Edit", key=f"edit_task_{task_id}", use_container_width=True):
                 st.session_state["edit_task_id"] = task_id
                 st.session_state["edit_task"] = task
+                st.session_state["show_edit_task_modal"] = True
                 st.rerun()
 
         with delete_col:
             if st.button("🗑️ Delete", key=f"delete_task_{task_id}", use_container_width=True):
                 st.session_state["delete_task_id"] = task_id
+                st.session_state["show_delete_task_modal"] = True
                 st.rerun()

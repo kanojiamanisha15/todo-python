@@ -1,7 +1,7 @@
 from api.todos import get_tasks
 from components.dashboard_header import show_dashboard_header
 from components.dashboard_stats import show_dashboard_stats
-from components.modals import show_add_todo_modal, show_edit_todo_modal, show_delete_todo_modal, show_delete_file_modal
+from components.modals import show_add_todo_modal, show_edit_todo_modal, show_delete_todo_modal
 from components.pagination import show_pagination
 from components.task_filter import initialize_task_filter_state, get_task_filter_values, show_task_filters
 from components.task_list import show_task_list
@@ -30,10 +30,6 @@ def show_task_modals():
     if st.session_state.get("delete_task_id", False):
         with st.container(border=True):
             show_delete_todo_modal()
-        st.divider()
-    if st.session_state.get("delete_file_id", False):
-        with st.container(border=True):
-            show_delete_file_modal()
         st.divider()
 
 def load_dashboard_stats(token:str)->dict|None:

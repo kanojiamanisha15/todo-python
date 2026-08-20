@@ -50,7 +50,7 @@ def show_register_page()->None:
     }
 
     try:
-        with st.spinner("Logging in..."):
+        with st.spinner("Registering in..."):
             response = register_user(payload)
             response_data = response.json()
             st.success(response_data.get("message", "Registered successfully"))

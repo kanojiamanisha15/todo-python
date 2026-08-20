@@ -17,7 +17,7 @@ def get_tasks(token:str|None=None, page:int=1, limit:int=10, search:str | None=N
 def get_task_by_id(token:str, task_id:int):
     return api_client.get(endpoint=f'/tasks/{task_id}', token=token)
 
-def create_task(token:str, title:str, description:str, is_completed:bool=False, files=None) -> dict:
+def create_task(token:str, title:str, description:str, is_completed:bool=False, files=None):
 
     data = {
         "title": title,
@@ -40,5 +40,5 @@ def delete_task(task_id:int, token:str|None=None) -> dict:
 def delete_task_file(file_id:int, token:str):
     return api_client.delete(endpoint=f'/tasks/files/{file_id}', token=token)
 
-def get_task_file(token:str|None, file_id:int):
+def get_task_file(token:str|None=None, file_id:int|None=None):
     return api_client.get(endpoint=f'/tasks/files/{file_id}', token=token)

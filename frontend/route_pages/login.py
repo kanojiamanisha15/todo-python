@@ -36,7 +36,6 @@ def show_login_page() -> None:
     }
 
     try:
-
         with st.spinner("Logging in..."):
             response = login_user(payload)
             response_data = response.json()
@@ -48,7 +47,6 @@ def show_login_page() -> None:
             set_authenticated(token)
             st.success(response_data.get("message", "Login successful"))
             st.rerun()
-
     except AuthenticationError as e:
         st.error(e.message)
     except ValidationError as e:

@@ -1,0 +1,88 @@
+2026-08-19 14:39:26,923 | INFO | todo_app | controller.py:61 | Login attempt | username=manishakanojia2@gmail.com
+2026-08-19 14:39:26,978 | INFO | todo_app | controller.py:79 | User logged in successfully | user_id=2
+2026-08-19 14:39:26,979 | INFO | todo_app | main.py:71 | POST /user/login | status=200 | user_id=None | username=None | duration=0.0675s, detail=Login successful
+2026-08-19 14:39:26,999 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:39:27,020 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0202s, detail=Tasks fetched successfully
+2026-08-19 14:39:27,024 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:39:27,029 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0041s, detail=Tasks fetched successfully
+2026-08-19 14:39:27,031 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0001s, detail=None
+2026-08-19 14:39:27,037 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0041s, detail=Tasks fetched successfully
+2026-08-19 14:39:27,041 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:39:27,046 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0035s, detail=Tasks fetched successfully
+2026-08-19 14:42:43,333 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0053s, detail=None
+2026-08-19 14:42:43,363 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0224s, detail=Tasks fetched successfully
+2026-08-19 14:42:43,366 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:42:43,370 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0034s, detail=Tasks fetched successfully
+2026-08-19 14:42:43,373 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:42:43,377 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0031s, detail=Tasks fetched successfully
+2026-08-19 14:42:43,381 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:42:43,389 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.006s, detail=Tasks fetched successfully
+2026-08-19 14:57:16,774 | INFO | todo_app | controller.py:61 | Login attempt | username=manishakanojia2@gmail.com
+2026-08-19 14:57:16,904 | INFO | todo_app | controller.py:79 | User logged in successfully | user_id=2
+2026-08-19 14:57:16,906 | INFO | todo_app | main.py:71 | POST /user/login | status=200 | user_id=None | username=None | duration=0.1776s, detail=Login successful
+2026-08-19 14:57:16,926 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:16,946 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0183s, detail=Tasks fetched successfully
+2026-08-19 14:57:16,948 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:16,953 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0034s, detail=Tasks fetched successfully
+2026-08-19 14:57:16,955 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0001s, detail=None
+2026-08-19 14:57:16,958 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0023s, detail=Tasks fetched successfully
+2026-08-19 14:57:16,962 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0001s, detail=None
+2026-08-19 14:57:16,966 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0037s, detail=Tasks fetched successfully
+2026-08-19 14:57:21,781 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0003s, detail=None
+2026-08-19 14:57:21,787 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0045s, detail=Tasks fetched successfully
+2026-08-19 14:57:21,797 | WARNING | todo_app | main.py:102 | GET /tasks/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOjIsInVzZXJuYW1lIjoibWFuaXNoYWthbm9qaWEyQGdtYWlsLmNvbSIsImV4cCI6MTc4NzE1MzIzNn0.PWRkoOr_jei8v3wRMC0frWtYZD7gMsW9cZoiXo3sh2o | status=401 | user_id=None | username=None | detail=You are unauthorized
+2026-08-19 14:57:35,378 | INFO | todo_app | controller.py:61 | Login attempt | username=manishakanojia2@gmail.com
+2026-08-19 14:57:35,445 | INFO | todo_app | controller.py:79 | User logged in successfully | user_id=2
+2026-08-19 14:57:35,446 | INFO | todo_app | main.py:71 | POST /user/login | status=200 | user_id=None | username=None | duration=0.0708s, detail=Login successful
+2026-08-19 14:57:35,464 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:35,471 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0058s, detail=Tasks fetched successfully
+2026-08-19 14:57:35,475 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0003s, detail=None
+2026-08-19 14:57:35,482 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0054s, detail=Tasks fetched successfully
+2026-08-19 14:57:35,488 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:35,492 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0032s, detail=Tasks fetched successfully
+2026-08-19 14:57:35,498 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:35,507 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.007s, detail=Tasks fetched successfully
+2026-08-19 14:57:40,312 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 14:57:40,316 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.003s, detail=Tasks fetched successfully
+2026-08-19 14:57:40,320 | WARNING | todo_app | main.py:102 | GET /tasks/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOjIsInVzZXJuYW1lIjoibWFuaXNoYWthbm9qaWEyQGdtYWlsLmNvbSIsImV4cCI6MTc4NzE1MzI1NX0.1pg7J3dyFIGkSeBJd7fJ_Ubb6aWDpqgzYIYduNof0v4 | status=401 | user_id=None | username=None | detail=You are unauthorized
+2026-08-19 15:00:29,872 | INFO | todo_app | controller.py:61 | Login attempt | username=manishakanojia2@gmail.com
+2026-08-19 15:00:29,934 | INFO | todo_app | controller.py:79 | User logged in successfully | user_id=2
+2026-08-19 15:00:29,935 | INFO | todo_app | main.py:71 | POST /user/login | status=200 | user_id=None | username=None | duration=0.0681s, detail=Login successful
+2026-08-19 15:00:29,958 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:00:29,963 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0041s, detail=Tasks fetched successfully
+2026-08-19 15:00:29,966 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:00:29,970 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0033s, detail=Tasks fetched successfully
+2026-08-19 15:00:29,972 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0001s, detail=None
+2026-08-19 15:00:29,976 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.003s, detail=Tasks fetched successfully
+2026-08-19 15:00:29,983 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0003s, detail=None
+2026-08-19 15:00:29,992 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0072s, detail=Tasks fetched successfully
+2026-08-19 15:00:34,427 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0007s, detail=None
+2026-08-19 15:00:34,432 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0038s, detail=Tasks fetched successfully
+2026-08-19 15:00:34,480 | INFO | todo_app | main.py:71 | GET /tasks/files/10 | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.045s, detail=File downloaded successfully
+2026-08-19 15:00:37,547 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:00:37,552 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0036s, detail=Tasks fetched successfully
+2026-08-19 15:00:37,558 | INFO | todo_app | main.py:71 | GET /tasks/files/10 | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0029s, detail=File downloaded successfully
+2026-08-19 15:00:39,539 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0004s, detail=None
+2026-08-19 15:00:39,543 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0034s, detail=Tasks fetched successfully
+2026-08-19 15:06:16,118 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0029s, detail=None
+2026-08-19 15:06:16,166 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0453s, detail=Tasks fetched successfully
+2026-08-19 15:06:16,170 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:06:16,174 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0035s, detail=Tasks fetched successfully
+2026-08-19 15:06:16,176 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0001s, detail=None
+2026-08-19 15:06:16,179 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0024s, detail=Tasks fetched successfully
+2026-08-19 15:06:16,185 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:06:16,193 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0069s, detail=Tasks fetched successfully
+2026-08-19 15:06:16,203 | INFO | todo_app | main.py:71 | GET /tasks/files/10 | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0051s, detail=File downloaded successfully
+2026-08-19 15:06:17,496 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0008s, detail=None
+2026-08-19 15:06:17,502 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0044s, detail=Tasks fetched successfully
+2026-08-19 15:06:17,518 | INFO | todo_app | main.py:71 | GET /tasks/files/10 | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0106s, detail=File downloaded successfully
+2026-08-19 15:06:28,103 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0042s, detail=None
+2026-08-19 15:06:28,132 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0264s, detail=Tasks fetched successfully
+2026-08-19 15:06:29,048 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:06:29,053 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.003s, detail=Tasks fetched successfully
+2026-08-19 15:06:29,906 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0002s, detail=None
+2026-08-19 15:06:29,913 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0057s, detail=Tasks fetched successfully
+2026-08-19 15:06:30,102 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0003s, detail=None
+2026-08-19 15:06:30,107 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0039s, detail=Tasks fetched successfully
+2026-08-19 15:06:30,358 | INFO | todo_app | main.py:71 | GET /tasks | status=307 | user_id=None | username=None | duration=0.0003s, detail=None
+2026-08-19 15:06:30,366 | INFO | todo_app | main.py:71 | GET /tasks/ | status=200 | user_id=2 | username=manishakanojia2@gmail.com | duration=0.0051s, detail=Tasks fetched successfully

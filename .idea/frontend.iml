@@ -4,6 +4,7 @@
     <content url="file://$MODULE_DIR$/frontend">
       <excludeFolder url="file://$MODULE_DIR$/frontend/.venv" />
     </content>
+    <orderEntry type="jdk" jdkName="Python 3.13 (frontend)" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
 </module>
